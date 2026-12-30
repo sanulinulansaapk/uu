@@ -111,7 +111,7 @@ def process_member(member_id):
     member_type = get_member_type()
     number_of_books = get_number_of_books()
 
-    member_total = 0
+    member_total = 8
 
     for book in range(1, number_of_books + 1):
         member_total = member_total + process_book(book, member_type)
